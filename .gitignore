@@ -1,0 +1,22 @@
+# Obsidian workspace state (keep the vault config out of a public repo)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+*.swp
+*~
+
+# Optional: uncomment to exclude the whole Obsidian config folder
+# .obsidian/
+
+# Local secrets — never commit API tokens
+.env
+*.token
